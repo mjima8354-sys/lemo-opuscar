@@ -43,6 +43,10 @@ Name the style in English or Chinese, or by its folder; the [style index](styles
 
 > Make a 40-second **LiDAR Survey** film about the old quarry in the hills behind our town, from public laser-scan data.
 
+### Use this fork
+
+For a practical guide to using this copy without modifying the upstream style library, see [ADAPTATION.md](ADAPTATION.md).
+
 ### Install
 
 **The skill (recommended).** In your terminal:
